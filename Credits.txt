@@ -1,0 +1,52 @@
+地球   E A R T H
+守护我们共同的家园
+
+40 秒   ·   1920 × 1080   ·   24 帧/秒   ·   立体声
+影片融合三维渲染、卫星数据可视化和国际空间站延时摄影。天体运动、光照与时间经过艺术化处理。
+
+发布时可随片保留以下署名
+
+地表、夜灯、云层与水面贴图改编自 Solar System Scope，按 CC BY 4.0 许可使用。
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+地表底图采用 NASA Earth Observatory 的 Blue Marble，经 Dbenbenn 拼合缩放。
+星图来自 NASA/Goddard Space Flight Center Scientific Visualization Studio，Gaia DR2 数据来自 ESA/Gaia/DPAC。
+南乔治亚岛飞越画面来自 NASA's Scientific Visualization Studio。
+国际空间站影像来自 Earth Science and Remote Sensing Unit, NASA Johnson Space Center。
+
+镜头与来源
+
+00:00–00:14  轨道日出与大西洋日照
+00:20–00:26  欧洲夜灯
+00:32–00:40  地球全景
+根据下列影像与数据制作三维场景，重新布光、着色并渲染云层、大气与海面反光。
+Solar System Scope  ·  Earth Day Map, Night Map, Clouds, Specular Map
+NASA Earth Observatory  ·  Blue Marble
+https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg
+NASA SVS  ·  Deep Star Maps 2020  ·  Ernie Wright
+https://svs.gsfc.nasa.gov/4851/
+
+00:14–00:17  南乔治亚岛冰川与海湾
+South Georgia Island Flyover  ·  Greg Shirah, NASA's Scientific Visualization Studio
+Landsat 8 影像与 SRTM 地形数据可视化
+https://svs.gsfc.nasa.gov/4797/
+
+00:17–00:20  地中海暮色
+Balearic Sea to Lake Turkana  ·  ISS Expedition 53
+https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/#BalearicSea-LakeTurkana_2018-03
+
+00:26–00:29  北美城市灯火
+Spectacular Aurora Borealis over Canada  ·  ISS Expedition 53
+https://eol.jsc.nasa.gov/BeyondThePhotography/CrewEarthObservationsVideos/#aurBorealis_ISS_20170928
+
+00:29–00:32  南极光
+Aurora Australis as seen from the ISS  ·  2022 年 8 月 17 日
+https://svs.gsfc.nasa.gov/31281/
+
+影像节选经裁切、调速和调色。NASA 未参与本片制作或背书。
+
+声音与字体
+
+本片原创配乐及声音设计。钢琴、竖琴、弦乐与圆号使用 Versilian Studios Chamber Orchestra 2 Community Edition 的 CC0 单音采样。
+https://github.com/sgossner/VSCO-2-CE
+中文使用思源宋体，拉丁字母使用 Cinzel。
